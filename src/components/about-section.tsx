@@ -46,11 +46,11 @@ export function AboutSection() {
             <Card>
               <CardContent className="p-6">
                 <h3 className="mb-4 text-xl font-semibold">My Tech Stack</h3>
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+                <div className="flex flex-wrap gap-4">
                   {skills.map((skill) => (
-                    <div key={skill.name} className="flex items-center gap-3 rounded-lg bg-secondary p-3">
-                      <skill.icon className="h-6 w-6 text-accent" />
-                      <span className="font-medium">{skill.name}</span>
+                    <div key={skill.name} className="flex items-center gap-3 rounded-lg bg-secondary p-3 transition-all hover:bg-primary/10 hover:shadow-md">
+                      <skill.icon className="h-6 w-6 text-primary" />
+                      <span className="font-medium text-primary/90">{skill.name}</span>
                     </div>
                   ))}
                 </div>
